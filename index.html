@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b1d3a">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Flash Reçu - Prototype Interactif</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></symbol><symbol id="fold" viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></symbol><symbol id="bars" viewBox="0 0 24 24"><path d="M5 20v-7M12 20V5M19 20v-10"/></symbol><symbol id="gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.900 4.900L7 7M17 17l2.100 2.100M4.900 19.100L7 17M17 7l2.100-2.100"/></symbol><symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol><symbol id="sl" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol><symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c0-3.500 3-6 6.500-6s6.500 2.500 6.500 6"/><circle cx="17" cy="9" r="2.500"/><path d="M17 14c3 0 4.500 2 4.500 5"/></symbol><symbol id="dollar" viewBox="0 0 24 24"><path d="M12 3v18M16 7.500c-1-1-2.500-1.500-4-1.500-2 0-3.500 1-3.500 2.500S10 11 12 11.500s3.500 1 3.500 2.500S14 17 12 17c-1.500 0-3-.5-4-1.500"/></symbol><symbol id="rec" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></symbol><symbol id="file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol><symbol id="truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 9h4l3 3v4h-7"/><circle cx="6.500" cy="17.500" r="2"/><circle cx="16.500" cy="17.500" r="2"/></symbol><symbol id="chk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></symbol><symbol id="store" viewBox="0 0 24 24"><path d="M4 9l1-5h14l1 5M4 9v11h16V9M4 9c0 2 3 2 4 0 1 2 3 2 4 0 1 2 3 2 4 0 1 2 4 2 4 0M10 20v-5h4v5"/></symbol><symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></symbol><symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></symbol><symbol id="msg" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol><symbol id="dc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.500 14.500c.5 1 1.500 1.500 2.500 1.500 1.500 0 2.500-.7 2.500-1.800S13.500 12 12 12s-2.500-.7-2.500-1.800S10.500 8.500 12 8.500c1 0 2 .5 2.500 1.500"/></symbol><symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.1"/></symbol><symbol id="bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol><symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol><symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol><symbol id="rst" viewBox="0 0 24 24"><path d="M3 12a9 9 0 109-9 9 9 0 00-6.500 2.800L3 8"/><path d="M3 3v5h5"/></symbol></defs></svg>
+<div class="app">
+  <header>
+    <img class="logo" src="logo.png" alt="Flash Reçu">
+    <div class="brand"><h1><b class="a">Flash</b> <b class="b">Reçu</b></h1><p id="hShop"></p></div>
+    <button class="shopbtn" onclick="go('profil')"><svg class="i"><use href="#store"/></svg></button>
+  </header>
+  <main id="main"></main>
+  <nav>
+    <button data-t="accueil" onclick="go('accueil')"><svg class="i"><use href="#home"/></svg>Accueil</button>
+    <button class="fab-wrap" onclick="openForm('recu')"><span class="fab"><svg class="i"><use href="#plus"/></svg></span>Créer</button>
+    <button data-t="historique" onclick="go('historique')"><svg class="i"><use href="#fold"/></svg>Historique</button>
+    <button data-t="stats" onclick="go('stats')"><svg class="i"><use href="#bars"/></svg>Stats</button>
+    <button data-t="profil" onclick="go('profil')"><svg class="i"><use href="#gear"/></svg>Profil</button>
+  </nav>
+  <div id="lock" class="lock hidden"></div>
+  <div id="modal" class="modal hidden"></div>
+  <div id="toast" class="toast hidden"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
